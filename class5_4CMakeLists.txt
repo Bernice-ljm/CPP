@@ -1,0 +1,3 @@
+cmake_minimum_required(VERSION 2.8.9)
+project(class5_4)
+add_executable(class5_4 class5_4separate.cpp class5_4point.cpp)
